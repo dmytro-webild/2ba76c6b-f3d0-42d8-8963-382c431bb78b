@@ -68,7 +68,7 @@ export default function LandingPage() {
           features={[
             {
               id: "1",              title: "Authentic Home Cooking",              description: "Every meal is prepared in the homes of passionate cooks using their family recipes and quality ingredients. You're not just getting food, you're getting culinary stories.",              media: {
-                imageSrc: "http://img.b2bpic.net/free-photo/side-view-woman-preparing-food-kitchen_23-2148804990.jpg"
+                imageSrc: "http://img.b2bpic.net/free-photo/side-view-woman-preparing-food-kitchen_23-2148804990.jpg?_wi=1"
               },
               items: [
                 { icon: Heart, text: "Made with love and passion" },
@@ -79,7 +79,7 @@ export default function LandingPage() {
             },
             {
               id: "2",              title: "Easy Ordering & Delivery",              description: "Browse available meals in your area, place your order, and receive delicious food at your doorstep. Simple, fast, and reliable.",              media: {
-                imageSrc: "http://img.b2bpic.net/free-vector/restaurant-ui-app-template_47987-1881.jpg"
+                imageSrc: "http://img.b2bpic.net/free-vector/restaurant-ui-app-template_47987-1881.jpg?_wi=1"
               },
               items: [
                 { icon: Smartphone, text: "Order in seconds through our app" },
@@ -112,10 +112,10 @@ export default function LandingPage() {
           useInvertedBackground={true}
           metrics={[
             {
-              id: "1",              value: "Browse",              title: "Explore Meals",              description: "Search through available meals from chefs in your area",              imageSrc: "http://img.b2bpic.net/free-vector/restaurant-ui-app-template_47987-1881.jpg"
+              id: "1",              value: "Browse",              title: "Explore Meals",              description: "Search through available meals from chefs in your area",              imageSrc: "http://img.b2bpic.net/free-vector/restaurant-ui-app-template_47987-1881.jpg?_wi=2"
             },
             {
-              id: "2",              value: "Order",              title: "Place Your Order",              description: "Choose your favorite meal and select delivery time",              imageSrc: "http://img.b2bpic.net/free-photo/side-view-woman-preparing-food-kitchen_23-2148804990.jpg"
+              id: "2",              value: "Order",              title: "Place Your Order",              description: "Choose your favorite meal and select delivery time",              imageSrc: "http://img.b2bpic.net/free-photo/side-view-woman-preparing-food-kitchen_23-2148804990.jpg?_wi=2"
             },
             {
               id: "3",              value: "Enjoy",              title: "Receive Fresh Meals",              description: "Get your meal delivered fresh and ready to enjoy",              imageSrc: "http://img.b2bpic.net/free-photo/food-delivery-service-employee-talking-with-customer-phone-studio-background_482257-89035.jpg"
@@ -156,22 +156,22 @@ export default function LandingPage() {
         <TestimonialCardTwelve
           testimonials={[
             {
-              id: "1",              name: "Sarah Chen",              imageSrc: "http://img.b2bpic.net/free-photo/young-businesswoman-portrait-office_1262-1506.jpg"
+              id: "1",              name: "Sarah Chen",              imageSrc: "http://img.b2bpic.net/free-photo/young-businesswoman-portrait-office_1262-1506.jpg?_wi=1"
             },
             {
-              id: "2",              name: "Marcus Williams",              imageSrc: "http://img.b2bpic.net/free-photo/happy-businessman-smiling-camera_1163-4660.jpg"
+              id: "2",              name: "Marcus Williams",              imageSrc: "http://img.b2bpic.net/free-photo/happy-businessman-smiling-camera_1163-4660.jpg?_wi=1"
             },
             {
               id: "3",              name: "Elena Rodriguez",              imageSrc: "http://img.b2bpic.net/free-photo/beautiful-young-businesswoman-smiling-camera_74855-3966.jpg"
             },
             {
-              id: "4",              name: "James Thompson",              imageSrc: "http://img.b2bpic.net/free-photo/happy-businessman-smiling-camera_1163-4660.jpg"
+              id: "4",              name: "James Thompson",              imageSrc: "http://img.b2bpic.net/free-photo/happy-businessman-smiling-camera_1163-4660.jpg?_wi=2"
             },
             {
-              id: "5",              name: "Priya Patel",              imageSrc: "http://img.b2bpic.net/free-photo/young-businesswoman-portrait-office_1262-1506.jpg"
+              id: "5",              name: "Priya Patel",              imageSrc: "http://img.b2bpic.net/free-photo/young-businesswoman-portrait-office_1262-1506.jpg?_wi=2"
             },
             {
-              id: "6",              name: "David Kim",              imageSrc: "http://img.b2bpic.net/free-photo/happy-businessman-smiling-camera_1163-4660.jpg"
+              id: "6",              name: "David Kim",              imageSrc: "http://img.b2bpic.net/free-photo/happy-businessman-smiling-camera_1163-4660.jpg?_wi=3"
             }
           ]}
           cardTitle="Over 5,000 satisfied diners and growing community of home chefs trust HomeMeals"
